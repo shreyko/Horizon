@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Horizon</title>
+  <meta name="description" content="Horizon — Coming soon.">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="backdrop" aria-hidden="true">
+    <div class="backdrop-grid"></div>
+    <div class="backdrop-glow"></div>
+    <svg class="horizon-arc" viewBox="0 0 1440 420" fill="none" preserveAspectRatio="none">
+      <defs>
+        <linearGradient id="arc-stroke" x1="0" y1="210" x2="1440" y2="210" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#0f172a" stop-opacity="0" />
+          <stop offset="25%" stop-color="#64748b" stop-opacity="0.16" />
+          <stop offset="50%" stop-color="#0f172a" stop-opacity="0.24" />
+          <stop offset="75%" stop-color="#64748b" stop-opacity="0.16" />
+          <stop offset="100%" stop-color="#0f172a" stop-opacity="0" />
+        </linearGradient>
+        <linearGradient id="arc-fill" x1="720" y1="60" x2="720" y2="420" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#94a3b8" stop-opacity="0.08" />
+          <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+        </linearGradient>
+      </defs>
+      <path d="M0 320 C360 110, 1080 110, 1440 320 L1440 420 L0 420 Z" fill="url(#arc-fill)" />
+      <path d="M0 320 C360 110, 1080 110, 1440 320" stroke="url(#arc-stroke)" stroke-width="1.25" />
+    </svg>
+  </div>
+
+  <div class="page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="Horizon home">
+        <svg class="brand-mark" width="24" height="24" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M3 16.5H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M6.5 16.5C6.5 13.4624 8.96243 11 12 11C15.0376 11 17.5 13.4624 17.5 16.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          <path d="M12 6.5V8" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+        </svg>
+        <span class="brand-name">Horizon</span>
+      </a>
+    </header>
+
+    <main class="hero">
+      <div class="status-pill">
+        <span class="status-dot" aria-hidden="true"></span>
+        <span>Coming soon</span>
+      </div>
+      <h1 class="hero-title">Horizon</h1>
+      <p class="hero-subtitle">Something new is taking shape.</p>
+    </main>
+
+    <footer class="site-footer">
+      <span>Horizon</span>
+      <span class="footer-sep" aria-hidden="true">/</span>
+      <span>2026</span>
+    </footer>
+  </div>
+</body>
+</html>
